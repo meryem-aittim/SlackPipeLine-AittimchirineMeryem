@@ -1,26 +1,24 @@
-# TP Slack Jenkins
+# TP Intégration Slack – Jenkins Pipeline
 
-Mini-projet Maven Java qui teste une méthode d'addition avec JUnit 5.
+**Étudiante :** Aittimchirine Meryem
 
-## Prérequis
+## Objectif
+Mettre en place un pipeline Jenkins qui compile, teste et package un projet Maven, puis notifie un canal Slack du résultat.
 
-- Java 17
-- Maven 3.x
+## Outils
+Jenkins, Slack, GitHub, Maven, Java 17
 
-## Compiler et lancer les tests
+## Captures d'exécution
 
-```bash
-mvn clean test
-```
 
-## Exécuter l'application
 
-```bash
-mvn -q exec:java -Dexec.mainClass=com.tp.App
-```
+### Build réussi
+![Build](images/build-success.png)
 
-La commande affiche `Résultat : 5`.
 
-## Pipeline Jenkins
 
-Le `Jenkinsfile` exécute `mvn clean test`. Configurez dans Jenkins un outil Maven nommé `Maven` et le plugin Slack. Le canal Slack utilisé est `#jenkins-notifications`.
+### Console Jenkins
+![Console](images/consolee.png)
+
+### Notifications Slack
+![Slack](images/slack-notifications.png)
